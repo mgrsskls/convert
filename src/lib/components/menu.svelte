@@ -44,8 +44,9 @@
 	<ul>
 		{#each menu as item}
 			<li>
-				<a href={item.path} aria-current={current === item.alias ? 'page' : 'false'}>{item.label}</a
-				>
+				<a href={item.path} aria-current={current === item.alias ? 'page' : 'false'}>
+					{item.label}
+				</a>
 			</li>
 		{/each}
 		<li>

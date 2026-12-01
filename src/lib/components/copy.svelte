@@ -31,18 +31,21 @@
 			class="Copy-icon"
 			xmlns="http://www.w3.org/2000/svg"
 			viewBox="0 0 469.3 469.3"
-			><path d="M330.7 0h-256C51 0 32 19 32 42.7v298.6h42.7V42.7h256V0z" /><path
-				d="M394.7 85.3H160c-23.6 0-42.7 19.1-42.7 42.7v298.7c0 23.5 19.1 42.6 42.7 42.6h234.7c23.5 0 42.6-19 42.6-42.6V128c0-23.6-19-42.7-42.6-42.7zm0 341.4H160V128h234.7v298.7z"
-			/></svg
 		>
+			<path d="M330.7 0h-256C51 0 32 19 32 42.7v298.6h42.7V42.7h256V0z" /><path
+				d="M394.7 85.3H160c-23.6 0-42.7 19.1-42.7 42.7v298.7c0 23.5 19.1 42.6 42.7 42.6h234.7c23.5 0 42.6-19 42.6-42.6V128c0-23.6-19-42.7-42.6-42.7zm0 341.4H160V128h234.7v298.7z"
+			/>
+		</svg>
 	</button>
 
 	{#if copied}
 		<span
 			class="Tooltip"
 			in:fade|global={{ delay: 0, duration: 100 }}
-			out:fade|global={{ delay: 0, duration: 500 }}>Copied!</span
+			out:fade|global={{ delay: 0, duration: 500 }}
 		>
+			Copied!
+		</span>
 	{/if}
 </span>
 

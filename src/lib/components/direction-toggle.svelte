@@ -13,10 +13,11 @@
 </script>
 
 {#if render}
-	<button type="button" class="ToggleDirection" onclick={bubble('click')}
-		>{i18n.changeDirection}
-		<span class="ToggleDirection-arrow ToggleDirection-arrow--horizontal" aria-hidden="true">⇄</span
-		>
+	<button type="button" class="ToggleDirection" onclick={bubble('click')}>
+		{i18n.changeDirection}
+		<span class="ToggleDirection-arrow ToggleDirection-arrow--horizontal" aria-hidden="true">
+			⇄
+		</span>
 		<span class="ToggleDirection-arrow ToggleDirection-arrow--vertical" aria-hidden="true">⇅</span>
 	</button>
 {/if}

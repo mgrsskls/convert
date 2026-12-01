@@ -8,17 +8,17 @@
 	<div>
 		<dt>{copy.createdBy}</dt>
 		<dd>
-			<a href="https://www.mgrossklaus.de" target="_blank" rel="noopener noreferrer"
-				>Michael Großklaus</a
-			>
+			<a href="https://www.mgrossklaus.de" target="_blank" rel="noopener noreferrer">
+				Michael Großklaus
+			</a>
 		</dd>
 	</div>
 	<div>
 		<dt>{copy.repository}</dt>
 		<dd>
-			<a href="https://github.com/mgrsskls/convert" target="_blank" rel="noopener noreferrer"
-				>https://github.com/mgrsskls/convert</a
-			>
+			<a href="https://github.com/mgrsskls/convert" target="_blank" rel="noopener noreferrer">
+				https://github.com/mgrsskls/convert
+			</a>
 		</dd>
 	</div>
 	<div>
@@ -44,17 +44,19 @@
 			<ul>
 				<li>
 					{copy.apiCurrencies}
-					<a href="https://www.currencyapi.com/" target="_blank" rel="noopener noreferrer"
-						>https://www.currencyapi.com/</a
-					>
+					<a href="https://www.currencyapi.com/" target="_blank" rel="noopener noreferrer">
+						https://www.currencyapi.com/
+					</a>
 				</li>
 				<li>
 					{copy.apiTimeZones}
 					<a
 						href="https://www.abstractapi.com/time-date-timezone-api"
 						target="_blank"
-						rel="noopener noreferrer">https://www.abstractapi.com/time-date-timezone-api</a
+						rel="noopener noreferrer"
 					>
+						https://www.abstractapi.com/time-date-timezone-api
+					</a>
 				</li>
 			</ul>
 		</dd>

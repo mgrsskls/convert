@@ -40,8 +40,9 @@
 
 <Accordion open={open === 'time-zone-to-time-zone'} id="time-zone-to-time-zone">
 	{#snippet title()}
-		Time Zone <span class="u-hiddenVisually">to</span><span class="Arrow" aria-hidden="true">→</span
-		> Time Zone
+		Time Zone <span class="u-hiddenVisually">to</span><span class="Arrow" aria-hidden="true">
+			→
+		</span> Time Zone
 	{/snippet}
 	{#snippet content()}
 		<Section
@@ -79,9 +80,9 @@
 </Accordion>
 <Accordion open={open === 'timestamp-to-time-zone'} id="timestamp-to-time-zone">
 	{#snippet title()}
-		UNIX Timestamp <span class="u-hiddenVisually">to</span><span class="Arrow" aria-hidden="true"
-			>→</span
-		> Time Zone
+		UNIX Timestamp <span class="u-hiddenVisually">to</span><span class="Arrow" aria-hidden="true">
+			→
+		</span> Time Zone
 	{/snippet}
 	{#snippet content()}
 		<Section
@@ -99,8 +100,9 @@
 </Accordion>
 <Accordion open={open === 'time-zone-to-utc'} id="time-zone-to-utc">
 	{#snippet title()}
-		Time Zone <span class="u-hiddenVisually">to</span><span class="Arrow" aria-hidden="true">→</span
-		> UTC
+		Time Zone <span class="u-hiddenVisually">to</span><span class="Arrow" aria-hidden="true">
+			→
+		</span> UTC
 	{/snippet}
 	{#snippet content()}
 		<Section
@@ -119,9 +121,9 @@
 </Accordion>
 <Accordion open={open === 'timestamp-to-utc'} id="timestamp-to-utc">
 	{#snippet title()}
-		UNIX Timestamp <span class="u-hiddenVisually">to</span><span class="Arrow" aria-hidden="true"
-			>→</span
-		> UTC
+		UNIX Timestamp <span class="u-hiddenVisually">to</span><span class="Arrow" aria-hidden="true">
+			→
+		</span> UTC
 	{/snippet}
 	{#snippet content()}
 		<Section
@@ -139,8 +141,9 @@
 </Accordion>
 <Accordion open={open === 'time-zone-to-timestamp'} id="time-zone-to-timestamp">
 	{#snippet title()}
-		Time Zone <span class="u-hiddenVisually">to</span><span class="Arrow" aria-hidden="true">→</span
-		> UNIX Timestamp
+		Time Zone <span class="u-hiddenVisually">to</span><span class="Arrow" aria-hidden="true">
+			→
+		</span> UNIX Timestamp
 	{/snippet}
 	{#snippet content()}
 		<Section

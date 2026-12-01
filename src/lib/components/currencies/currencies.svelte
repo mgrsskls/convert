@@ -188,13 +188,15 @@
 />
 
 <p>
-	<small
-		>Currency conversion rates are updated daily via <a
+	<small>
+		Currency conversion rates are updated daily via <a
 			href="https://www.currencyapi.com/"
 			target="_blank"
-			rel="noopener noreferrer">https://www.currencyapi.com/</a
-		>.</small
-	>
+			rel="noopener noreferrer"
+		>
+			https://www.currencyapi.com/
+		</a>.
+	</small>
 </p>
 
 <datalist id="currencyList">
