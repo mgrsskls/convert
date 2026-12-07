@@ -23,7 +23,7 @@
 		"#lib/*": "./src/lib/*"
 	},
 	"devDependencies": {
-		"@axe-core/cli": "^4.14.0",
+		"@axe-core/cli": "^4.14.1",
 		"@eslint/js": "^10.0.1",
 		"@sveltejs/adapter-netlify": "^7.0.1",
 		"@sveltejs/kit": "^3.4.0",
